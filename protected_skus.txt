@@ -10,3 +10,5 @@
 # 2026-11-21 the nightly found these listings showing ANOTHER product - zeroed and frozen automatically; release only after the page or the row is fixed
 # 2026-11-27 the nightly found these listings showing ANOTHER product - zeroed and frozen automatically; release only after the page or the row is fixed
 # 2026-12-04 the nightly found these listings showing ANOTHER product - zeroed and frozen automatically; release only after the page or the row is fixed
+# 2026-12-09 the nightly found these listings showing ANOTHER product - zeroed and frozen automatically; release only after the page or the row is fixed
+817831777281  # Sheet1 row 1059: row = 2027 Newest LAUNCH X431 Pro Elite V+ Bidirect | page = Vgate iCar Pro Wi-Fi OBD2 Scanner Scan Tools
