@@ -18,3 +18,4 @@
 861001325734  # Sheet1 row 1192: row = Android 16 Apple CarPlay SWC RDS BT For VW TR | page = For VW POLO 2009-2014 7" Car Stereo Radio App
 # 2026-12-15 the nightly found these listings showing ANOTHER product - zeroed and frozen automatically; release only after the page or the row is fixed
 # 2026-12-16 the nightly found these listings showing ANOTHER product - zeroed and frozen automatically; release only after the page or the row is fixed
+# 2026-12-18 the nightly found these listings showing ANOTHER product - zeroed and frozen automatically; release only after the page or the row is fixed
