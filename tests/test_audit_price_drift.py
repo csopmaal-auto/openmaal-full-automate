@@ -1,5 +1,10 @@
 """The price/stock sweep: which listings it leaves alone."""
-import audit_price_drift as audit
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+import audit_price_drift as audit  # noqa: E402
 
 
 # --- Buy Box: only a price the engine really lowered is left alone (2026-12-29) ---
